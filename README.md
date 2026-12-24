@@ -1,13 +1,15 @@
 # PatiTakip | Version 4.4
 
-## Hazır verilerle demo
+## Hazır Verilerle Demo
 
-VS Code'da çıkarttığınız `PatiTakip-Version4.4` klasörünü açın. Önce çalışıyorsa önceki sürümün sunucusunu `Ctrl+C` ile durdurun. Yeni bir **Command Prompt (CMD)** terminalinde çalıştırın:
+Windows’ta Python 3.12 kurulu olmalıdır. İndirip ayıkladığınız proje klasöründe, `backend` ve `frontend` klasörlerinin bulunduğu dizinde Komut İstemi’ni (CMD) açın. Ardından şu komutları sırasıyla çalıştırın:
 
-```py -3.12 -m venv .venv
+```cmd
+py -3.12 -m venv .venv
 .venv\Scripts\python.exe -m pip install -r backend\requirements.txt
 cd backend
 ..\.venv\Scripts\python.exe run_demo.py
+```
 
 - Arayüz: http://127.0.0.1:8000/ui/
 - İlan sahibi örnek hesabı: `selin@example.com`
