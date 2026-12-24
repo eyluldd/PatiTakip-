@@ -1,4 +1,4 @@
-# PatiTakip | Version 4.4
+# PatiTakip 
 
 ## Hazır Verilerle Demo
 
