@@ -1,15 +1,13 @@
 # PatiTakip | Version 4.4
 
-11–12. hafta teslimi ilan yayımlama, başvuru, aday değerlendirme, sahiplik devri ve dijital aşı karnesi akışını bir araya getirir.
-
 ## Hazır verilerle demo
 
 VS Code'da çıkarttığınız `PatiTakip-Version4.4` klasörünü açın. Önce çalışıyorsa önceki sürümün sunucusunu `Ctrl+C` ile durdurun. Yeni bir **Command Prompt (CMD)** terminalinde çalıştırın:
 
-```cmd
+```py -3.12 -m venv .venv
+.venv\Scripts\python.exe -m pip install -r backend\requirements.txt
 cd backend
-"C:\Users\Ms Dogru\Desktop\PatiTakip Projesi\venv\Scripts\python.exe" run_demo.py
-```
+..\.venv\Scripts\python.exe run_demo.py
 
 - Arayüz: http://127.0.0.1:8000/ui/
 - İlan sahibi örnek hesabı: `selin@example.com`
@@ -77,8 +75,4 @@ Vite adresi http://127.0.0.1:5173/ şeklindedir. Aktivasyon bağlantılarının 
 
 - `backend`: FastAPI, SQLite modelleri, sahiplendirme, aşı, hesap ve yönetim servisleri.
 - `frontend`: React kaynak kodu, Vite yapılandırması ve tarayıcıda çalıştırılabilir yerel demo.
-- `Hafta-11-12-Portal-Raporu.md`: Proje Portalı için son iki haftanın ilerleme raporu.
-- `Proje-I-Teknik-Kitapcik.md`: Proje I rapor taslağı, yetki matrisi ve test sonuçları.
-- `Puanlama-ve-Saglik-Kaynaklari.md`: Puan tablosu, 93 puanlık örnek ve sağlık verisinin kaynakları.
-- `Hafta-09-Teknik-Not.md` ve `Hafta-09-10-Ilerleme-Raporu.md`: Önceki dönem notları.
-- [Jüri sunumu](https://chatgpt.com/space/page_224af806843081918ad33df0e15418e7): Yedi slaytlık sunum.
+
